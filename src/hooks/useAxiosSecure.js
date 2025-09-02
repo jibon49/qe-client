@@ -4,7 +4,7 @@ import { AuthContext } from "../Authproviders/Authproviders";
 import { useNavigate } from "react-router-dom";
 
 const axiosSecure = axios.create({
-    baseURL: import.meta.env.VITE_API_URL || "http://localhost:5000",
+    baseURL: import.meta.env.VITE_API_URL || "https://qe-server.vercel.app/",
 });
 
 const useAxiosSecure = () => {
